@@ -1,0 +1,23 @@
+* {
+	margin: 0;
+	border: 0;
+}
+
+div#hero {
+	height: 100vh;
+	background-image: url("./Windows 11.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+p#hero-text {
+	text-align: center;
+	color: lemonchiffon;
+	font-size: 64px;
+	font-weight: bold;
+}
